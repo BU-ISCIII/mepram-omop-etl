@@ -1,0 +1,14 @@
+muestra;reino;reino_vocabulary_id;reino_concept_name;reino_concept_code;reino_concept_id;vocabulary_id;concept_name;concept_code;concept_id;domain_id
+sangre;bacteria;SNOMED;Domain Bacteria;409822003;4249833;LOINC;Bacteria identified in Blood by Culture;600-7;3023368;Measurement
+sangre;hongo;SNOMED;Fungi;414561005;4188300;LOINC;Fungus identified in Blood by Culture;601-5;3009171;Measurement
+sangre;virus;SNOMED;Virus;49872002;4177956;LOINC;Virus identified in Blood by Culture;5883-4;3005074;Measurement
+sangre;protozoo;SNOMED;Kingdom Protozoa;417396000;4219297;LOINC;Protozoa identified in Specimen;38401-6;3048173;Measurement
+orina;bacteria;SNOMED;Domain Bacteria;409822003;4249833;LOINC;Bacteria identified in Urine by Culture;630-4;3026008;Measurement
+orina;hongo;SNOMED;Fungi;414561005;4188300;LOINC;Fungus identified in Urine by Culture;40435-0;3041748;Measurement
+orina;virus;SNOMED;Virus;49872002;4177956;LOINC;Virus identified in Urine by Culture;14457-6;3016439;Measurement
+orina;protozoo;SNOMED;Kingdom Protozoa;417396000;4219297;LOINC;Protozoa identified in Specimen;38401-6;3048173;Measurement
+otra;bacteria;SNOMED;Domain Bacteria;409822003;4249833;LOINC;Bacteria identified in Specimen by Culture;6463-4;3002619;Measurement
+otra;hongo;SNOMED;Fungi;414561005;4188300;LOINC;Fungus identified in Specimen by Culture;580-1;3000494;Measurement
+otra;virus;SNOMED;Virus;49872002;4177956;LOINC;Virus identified in Specimen by Culture;6584-7;3028433;Measurement
+otra;protozoo;SNOMED;Kingdom Protozoa;417396000;4219297;LOINC;Protozoa identified in Specimen;38401-6;3048173;Measurement
+cualquiera;sin reino;;;;;LOINC;Microorganism identified in Specimen by Culture;11475-1;3024461;Measurement

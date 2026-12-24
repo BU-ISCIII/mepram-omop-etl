@@ -1,0 +1,34 @@
+# Configuration of the MePRAM-Cohort ETL (REDCap -> OMOP CDM 5.4).
+# It holds no credentials: the PostgreSQL user and password are read from OMOP_USER and OMOP_PASSWORD
+# (OMOP_HOST and OMOP_PORT optional), and the REDCap token from the variable named in origen$api$token_env.
+# Relative paths are resolved from the root of the ETL (the folder that contains config/).
+
+origen:
+  modo: csv                                 # csv | api
+  csv: data/redcap_export.csv               # REDCap export (records, flat, raw values); not included in the package
+  api:
+    url_env: REDCAP_API_URL                 # e.g. https://redcap.example.org/api/
+    token_env: REDCAP_API_TOKEN
+  centros: referencia/centros.csv           # REDCap data access groups (= hospitals); in api mode they are read from the API
+
+destino:
+  db: db_mepram_omop
+  schema: cdm
+
+semantica:
+  roseta: referencia/roseta.csv                   # REDCap variable, branch and value -> standard and valid concept
+  atc2ingrediente: referencia/atc2ingrediente.csv # ATC code -> standard RxNorm ingredients (rule V3)
+  pruebas_cultivo: referencia/pruebas_cultivo.csv # specimen and kingdom of the organism -> LOINC test of the culture (rule M1)
+
+tipo_registro: 32809                        # Case Report Form (rule G2)
+
+cdm_source:
+  cdm_source_name: MEPRAM
+  cdm_source_abbreviation: MEPRAM
+  cdm_holder: ISCIII
+  source_description: Repositorio OMOP/OHDSI de la cohorte MePRAM, PMP22/00092
+  cdm_version: "5.4"
+  cdm_version_concept_id: 756265
+
+logs: logs
+salida: salida
